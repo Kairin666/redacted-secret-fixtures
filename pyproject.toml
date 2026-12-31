@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "redacted-secret-fixtures"
+version = "0.1.0"
+description = "Zero-real-secret synthetic credential & redacted log fixture generator for safely testing secret scanners and security UIs."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Kairin666" }]
+keywords = ["secrets", "redaction", "fixtures", "testing", "security", "devsecops", "scanner"]
+
+[project.scripts]
+secret-fixtures = "redacted_secret_fixtures.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

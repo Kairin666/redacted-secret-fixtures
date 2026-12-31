@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "redacted-secret-fixtures"
-version = "0.2.0"
+version = "0.3.0"
 description = "Zero-real-secret synthetic credential & redacted log fixture generator for safely testing secret scanners and security UIs."
 readme = "README.md"
 license = { text = "MIT" }
